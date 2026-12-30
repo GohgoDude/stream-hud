@@ -59,7 +59,7 @@ async def handler(websocket):
                 stats = event["stats"]["data"]
                 latitude = stats.get("latitude")
                 longitude = stats.get("longitude")
-                print(latitude, longitude)
+                #print(latitude, longitude)
 
 async def main():
     server = await serve(handler, IP_ADDRESS, 8765)

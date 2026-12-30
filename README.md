@@ -16,6 +16,9 @@ Start the Websocket:
 ```py app.py```
 
 # Moblin websocket client setup (on iPhone)
+
+Ensure location services are turned on for Moblin if you want longitude, latitude and other location-based data such as weather, speed, gust and altitude.
+
 Password Setup:
 
 ```Settings > Remote Control > Password > (enter your password here)```
